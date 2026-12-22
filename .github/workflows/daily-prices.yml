@@ -1,0 +1,147 @@
+name: Daily Grocery Prices
+
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+    inputs:
+      store:
+        description: "Store to run (all, walmart, nofrills, foodbasics, tnt)"
+        required: false
+        default: "all"
+      mode:
+        description: "Crawl mode (discover or refresh)"
+        required: false
+        default: "discover"
+      shard:
+        description: "Shard index (0-6, all, or auto for UTC day of week)"
+        required: false
+        default: "auto"
+      dry_run:
+        description: "Validate JSONL only without writing to Postgres"
+        type: boolean
+        required: false
+        default: false
+      force_load:
+        description: "Bypass <50% safety gate (use for initial bootstrap)"
+        type: boolean
+        required: false
+        default: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "ScrapyCrawlers/requirements.txt"
+      - run: pip install -r ScrapyCrawlers/requirements.txt
+      - run: pytest ScrapyCrawlers/tests -v
+
+  scrape:
+    needs: test
+    # CI always uses the Scrapy spiders directly. The CDP real-Chrome
+    # engine (scripts/run_pipeline.py default) is for local runs only:
+    # runners have no persistent Chrome profile, and their datacenter
+    # IPs are exactly what CDP-on-your-machine avoids.
+    runs-on: ubuntu-latest
+    # Slow pace by design (random ~3-10s between requests, settings.py):
+    # a daily shard is minutes, but a manual shard=all run can take a
+    # while, especially for browser stores - hence 90, not 45.
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - store: walmart
+            needs_browser: false
+          - store: nofrills
+            needs_browser: false
+          - store: foodbasics
+            needs_browser: true
+          - store: tnt
+            needs_browser: false
+
+    if: ${{ github.event_name == 'schedule' || inputs.store == 'all' || inputs.store == matrix.store }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "ScrapyCrawlers/requirements.txt"
+
+      - name: Install Python dependencies
+        run: pip install -r ScrapyCrawlers/requirements.txt
+
+      - name: Cache Playwright browsers
+        if: matrix.needs_browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('ScrapyCrawlers/requirements.txt') }}
+
+      - name: Install Playwright Chromium
+        if: matrix.needs_browser
+        run: playwright install chromium
+
+      - name: Resolve shard and mode
+        id: cfg
+        run: |
+          MODE="${{ inputs.mode || 'discover' }}"
+          SHARD_IN="${{ inputs.shard || 'auto' }}"
+          if [ "$SHARD_IN" = "auto" ]; then
+            SHARD=$(date -u +%w)
+          else
+            SHARD="$SHARD_IN"
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "shard=$SHARD" >> "$GITHUB_OUTPUT"
+
+      - name: Run Scrapy spider
+        working-directory: ScrapyCrawlers
+        run: |
+          mkdir -p out
+          scrapy crawl "${{ matrix.store }}" \
+            -a mode="${{ steps.cfg.outputs.mode }}" \
+            -a shard="${{ steps.cfg.outputs.shard }}" \
+            -O "out/${{ matrix.store }}.jsonl" \
+            -L INFO \
+            --logfile "out/${{ matrix.store }}.log"
+
+      - name: Upload crawl artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawl-${{ matrix.store }}-${{ github.run_id }}
+          path: |
+            ScrapyCrawlers/out/${{ matrix.store }}.jsonl
+            ScrapyCrawlers/out/${{ matrix.store }}.log
+          retention-days: 7
+
+      - name: Load prices into Postgres
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          PRICE_SCRAPING_DATABASE_URL: ${{ secrets.PRICE_SCRAPING_DATABASE_URL }}
+          PRICE_SCRAPING_DATABASE_USERNAME: ${{ secrets.PRICE_SCRAPING_DATABASE_USERNAME }}
+          PRICE_SCRAPING_DATABASE_PASSWORD: ${{ secrets.PRICE_SCRAPING_DATABASE_PASSWORD }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ] || [ -z "${DATABASE_URL}${PRICE_SCRAPING_DATABASE_URL}" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --dry-run"
+          fi
+          if [ "${{ inputs.force_load }}" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --force"
+          fi
+          python Database/load_prices.py \
+            --input "ScrapyCrawlers/out/${{ matrix.store }}.jsonl" \
+            --store "${{ matrix.store }}" \
+            --mode "${{ steps.cfg.outputs.mode }}" \
+            --shard "${{ steps.cfg.outputs.shard }}" \
+            $EXTRA_ARGS | tee -a "$GITHUB_STEP_SUMMARY"

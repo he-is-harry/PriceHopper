@@ -1,0 +1,306 @@
+{
+  "store": "foodbasics",
+  "total_seeds": 60,
+  "seeds": [
+    {
+      "label": "milk",
+      "url": "https://www.foodbasics.ca/search?searchTerm=milk",
+      "shard": 0
+    },
+    {
+      "label": "eggs",
+      "url": "https://www.foodbasics.ca/search?searchTerm=eggs",
+      "shard": 1
+    },
+    {
+      "label": "bread",
+      "url": "https://www.foodbasics.ca/search?searchTerm=bread",
+      "shard": 2
+    },
+    {
+      "label": "butter",
+      "url": "https://www.foodbasics.ca/search?searchTerm=butter",
+      "shard": 3
+    },
+    {
+      "label": "cheese",
+      "url": "https://www.foodbasics.ca/search?searchTerm=cheese",
+      "shard": 4
+    },
+    {
+      "label": "yogurt",
+      "url": "https://www.foodbasics.ca/search?searchTerm=yogurt",
+      "shard": 5
+    },
+    {
+      "label": "cream",
+      "url": "https://www.foodbasics.ca/search?searchTerm=cream",
+      "shard": 6
+    },
+    {
+      "label": "chicken",
+      "url": "https://www.foodbasics.ca/search?searchTerm=chicken",
+      "shard": 0
+    },
+    {
+      "label": "beef",
+      "url": "https://www.foodbasics.ca/search?searchTerm=beef",
+      "shard": 1
+    },
+    {
+      "label": "pork",
+      "url": "https://www.foodbasics.ca/search?searchTerm=pork",
+      "shard": 2
+    },
+    {
+      "label": "salmon",
+      "url": "https://www.foodbasics.ca/search?searchTerm=salmon",
+      "shard": 3
+    },
+    {
+      "label": "shrimp",
+      "url": "https://www.foodbasics.ca/search?searchTerm=shrimp",
+      "shard": 4
+    },
+    {
+      "label": "tofu",
+      "url": "https://www.foodbasics.ca/search?searchTerm=tofu",
+      "shard": 5
+    },
+    {
+      "label": "bacon",
+      "url": "https://www.foodbasics.ca/search?searchTerm=bacon",
+      "shard": 6
+    },
+    {
+      "label": "apples",
+      "url": "https://www.foodbasics.ca/search?searchTerm=apples",
+      "shard": 0
+    },
+    {
+      "label": "bananas",
+      "url": "https://www.foodbasics.ca/search?searchTerm=bananas",
+      "shard": 1
+    },
+    {
+      "label": "oranges",
+      "url": "https://www.foodbasics.ca/search?searchTerm=oranges",
+      "shard": 2
+    },
+    {
+      "label": "berries",
+      "url": "https://www.foodbasics.ca/search?searchTerm=berries",
+      "shard": 3
+    },
+    {
+      "label": "grapes",
+      "url": "https://www.foodbasics.ca/search?searchTerm=grapes",
+      "shard": 4
+    },
+    {
+      "label": "avocado",
+      "url": "https://www.foodbasics.ca/search?searchTerm=avocado",
+      "shard": 5
+    },
+    {
+      "label": "tomatoes",
+      "url": "https://www.foodbasics.ca/search?searchTerm=tomatoes",
+      "shard": 6
+    },
+    {
+      "label": "potatoes",
+      "url": "https://www.foodbasics.ca/search?searchTerm=potatoes",
+      "shard": 0
+    },
+    {
+      "label": "onions",
+      "url": "https://www.foodbasics.ca/search?searchTerm=onions",
+      "shard": 1
+    },
+    {
+      "label": "carrots",
+      "url": "https://www.foodbasics.ca/search?searchTerm=carrots",
+      "shard": 2
+    },
+    {
+      "label": "broccoli",
+      "url": "https://www.foodbasics.ca/search?searchTerm=broccoli",
+      "shard": 3
+    },
+    {
+      "label": "lettuce",
+      "url": "https://www.foodbasics.ca/search?searchTerm=lettuce",
+      "shard": 4
+    },
+    {
+      "label": "spinach",
+      "url": "https://www.foodbasics.ca/search?searchTerm=spinach",
+      "shard": 5
+    },
+    {
+      "label": "mushrooms",
+      "url": "https://www.foodbasics.ca/search?searchTerm=mushrooms",
+      "shard": 6
+    },
+    {
+      "label": "rice",
+      "url": "https://www.foodbasics.ca/search?searchTerm=rice",
+      "shard": 0
+    },
+    {
+      "label": "pasta",
+      "url": "https://www.foodbasics.ca/search?searchTerm=pasta",
+      "shard": 1
+    },
+    {
+      "label": "flour",
+      "url": "https://www.foodbasics.ca/search?searchTerm=flour",
+      "shard": 2
+    },
+    {
+      "label": "sugar",
+      "url": "https://www.foodbasics.ca/search?searchTerm=sugar",
+      "shard": 3
+    },
+    {
+      "label": "oatmeal",
+      "url": "https://www.foodbasics.ca/search?searchTerm=oatmeal",
+      "shard": 4
+    },
+    {
+      "label": "cereal",
+      "url": "https://www.foodbasics.ca/search?searchTerm=cereal",
+      "shard": 5
+    },
+    {
+      "label": "olive oil",
+      "url": "https://www.foodbasics.ca/search?searchTerm=olive+oil",
+      "shard": 6
+    },
+    {
+      "label": "coca-cola",
+      "url": "https://www.foodbasics.ca/search?searchTerm=coca-cola",
+      "shard": 0
+    },
+    {
+      "label": "pepsi",
+      "url": "https://www.foodbasics.ca/search?searchTerm=pepsi",
+      "shard": 1
+    },
+    {
+      "label": "orange juice",
+      "url": "https://www.foodbasics.ca/search?searchTerm=orange+juice",
+      "shard": 2
+    },
+    {
+      "label": "apple juice",
+      "url": "https://www.foodbasics.ca/search?searchTerm=apple+juice",
+      "shard": 3
+    },
+    {
+      "label": "coffee",
+      "url": "https://www.foodbasics.ca/search?searchTerm=coffee",
+      "shard": 4
+    },
+    {
+      "label": "tea",
+      "url": "https://www.foodbasics.ca/search?searchTerm=tea",
+      "shard": 5
+    },
+    {
+      "label": "water",
+      "url": "https://www.foodbasics.ca/search?searchTerm=water",
+      "shard": 6
+    },
+    {
+      "label": "chips",
+      "url": "https://www.foodbasics.ca/search?searchTerm=chips",
+      "shard": 0
+    },
+    {
+      "label": "crackers",
+      "url": "https://www.foodbasics.ca/search?searchTerm=crackers",
+      "shard": 1
+    },
+    {
+      "label": "cookies",
+      "url": "https://www.foodbasics.ca/search?searchTerm=cookies",
+      "shard": 2
+    },
+    {
+      "label": "chocolate",
+      "url": "https://www.foodbasics.ca/search?searchTerm=chocolate",
+      "shard": 3
+    },
+    {
+      "label": "ice cream",
+      "url": "https://www.foodbasics.ca/search?searchTerm=ice+cream",
+      "shard": 4
+    },
+    {
+      "label": "peanut butter",
+      "url": "https://www.foodbasics.ca/search?searchTerm=peanut+butter",
+      "shard": 5
+    },
+    {
+      "label": "jam",
+      "url": "https://www.foodbasics.ca/search?searchTerm=jam",
+      "shard": 6
+    },
+    {
+      "label": "canned soup",
+      "url": "https://www.foodbasics.ca/search?searchTerm=canned+soup",
+      "shard": 0
+    },
+    {
+      "label": "canned beans",
+      "url": "https://www.foodbasics.ca/search?searchTerm=canned+beans",
+      "shard": 1
+    },
+    {
+      "label": "tomato sauce",
+      "url": "https://www.foodbasics.ca/search?searchTerm=tomato+sauce",
+      "shard": 2
+    },
+    {
+      "label": "ketchup",
+      "url": "https://www.foodbasics.ca/search?searchTerm=ketchup",
+      "shard": 3
+    },
+    {
+      "label": "mayonnaise",
+      "url": "https://www.foodbasics.ca/search?searchTerm=mayonnaise",
+      "shard": 4
+    },
+    {
+      "label": "soy sauce",
+      "url": "https://www.foodbasics.ca/search?searchTerm=soy+sauce",
+      "shard": 5
+    },
+    {
+      "label": "toilet paper",
+      "url": "https://www.foodbasics.ca/search?searchTerm=toilet+paper",
+      "shard": 6
+    },
+    {
+      "label": "paper towel",
+      "url": "https://www.foodbasics.ca/search?searchTerm=paper+towel",
+      "shard": 0
+    },
+    {
+      "label": "dish soap",
+      "url": "https://www.foodbasics.ca/search?searchTerm=dish+soap",
+      "shard": 1
+    },
+    {
+      "label": "laundry detergent",
+      "url": "https://www.foodbasics.ca/search?searchTerm=laundry+detergent",
+      "shard": 2
+    },
+    {
+      "label": "frozen pizza",
+      "url": "https://www.foodbasics.ca/search?searchTerm=frozen+pizza",
+      "shard": 3
+    }
+  ]
+}

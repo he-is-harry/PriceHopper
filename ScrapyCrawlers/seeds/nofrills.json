@@ -1,0 +1,306 @@
+{
+  "store": "nofrills",
+  "total_seeds": 60,
+  "seeds": [
+    {
+      "label": "milk",
+      "url": "https://www.nofrills.ca/search?search-bar=milk",
+      "shard": 0
+    },
+    {
+      "label": "eggs",
+      "url": "https://www.nofrills.ca/search?search-bar=eggs",
+      "shard": 1
+    },
+    {
+      "label": "bread",
+      "url": "https://www.nofrills.ca/search?search-bar=bread",
+      "shard": 2
+    },
+    {
+      "label": "butter",
+      "url": "https://www.nofrills.ca/search?search-bar=butter",
+      "shard": 3
+    },
+    {
+      "label": "cheese",
+      "url": "https://www.nofrills.ca/search?search-bar=cheese",
+      "shard": 4
+    },
+    {
+      "label": "yogurt",
+      "url": "https://www.nofrills.ca/search?search-bar=yogurt",
+      "shard": 5
+    },
+    {
+      "label": "cream",
+      "url": "https://www.nofrills.ca/search?search-bar=cream",
+      "shard": 6
+    },
+    {
+      "label": "chicken",
+      "url": "https://www.nofrills.ca/search?search-bar=chicken",
+      "shard": 0
+    },
+    {
+      "label": "beef",
+      "url": "https://www.nofrills.ca/search?search-bar=beef",
+      "shard": 1
+    },
+    {
+      "label": "pork",
+      "url": "https://www.nofrills.ca/search?search-bar=pork",
+      "shard": 2
+    },
+    {
+      "label": "salmon",
+      "url": "https://www.nofrills.ca/search?search-bar=salmon",
+      "shard": 3
+    },
+    {
+      "label": "shrimp",
+      "url": "https://www.nofrills.ca/search?search-bar=shrimp",
+      "shard": 4
+    },
+    {
+      "label": "tofu",
+      "url": "https://www.nofrills.ca/search?search-bar=tofu",
+      "shard": 5
+    },
+    {
+      "label": "bacon",
+      "url": "https://www.nofrills.ca/search?search-bar=bacon",
+      "shard": 6
+    },
+    {
+      "label": "apples",
+      "url": "https://www.nofrills.ca/search?search-bar=apples",
+      "shard": 0
+    },
+    {
+      "label": "bananas",
+      "url": "https://www.nofrills.ca/search?search-bar=bananas",
+      "shard": 1
+    },
+    {
+      "label": "oranges",
+      "url": "https://www.nofrills.ca/search?search-bar=oranges",
+      "shard": 2
+    },
+    {
+      "label": "berries",
+      "url": "https://www.nofrills.ca/search?search-bar=berries",
+      "shard": 3
+    },
+    {
+      "label": "grapes",
+      "url": "https://www.nofrills.ca/search?search-bar=grapes",
+      "shard": 4
+    },
+    {
+      "label": "avocado",
+      "url": "https://www.nofrills.ca/search?search-bar=avocado",
+      "shard": 5
+    },
+    {
+      "label": "tomatoes",
+      "url": "https://www.nofrills.ca/search?search-bar=tomatoes",
+      "shard": 6
+    },
+    {
+      "label": "potatoes",
+      "url": "https://www.nofrills.ca/search?search-bar=potatoes",
+      "shard": 0
+    },
+    {
+      "label": "onions",
+      "url": "https://www.nofrills.ca/search?search-bar=onions",
+      "shard": 1
+    },
+    {
+      "label": "carrots",
+      "url": "https://www.nofrills.ca/search?search-bar=carrots",
+      "shard": 2
+    },
+    {
+      "label": "broccoli",
+      "url": "https://www.nofrills.ca/search?search-bar=broccoli",
+      "shard": 3
+    },
+    {
+      "label": "lettuce",
+      "url": "https://www.nofrills.ca/search?search-bar=lettuce",
+      "shard": 4
+    },
+    {
+      "label": "spinach",
+      "url": "https://www.nofrills.ca/search?search-bar=spinach",
+      "shard": 5
+    },
+    {
+      "label": "mushrooms",
+      "url": "https://www.nofrills.ca/search?search-bar=mushrooms",
+      "shard": 6
+    },
+    {
+      "label": "rice",
+      "url": "https://www.nofrills.ca/search?search-bar=rice",
+      "shard": 0
+    },
+    {
+      "label": "pasta",
+      "url": "https://www.nofrills.ca/search?search-bar=pasta",
+      "shard": 1
+    },
+    {
+      "label": "flour",
+      "url": "https://www.nofrills.ca/search?search-bar=flour",
+      "shard": 2
+    },
+    {
+      "label": "sugar",
+      "url": "https://www.nofrills.ca/search?search-bar=sugar",
+      "shard": 3
+    },
+    {
+      "label": "oatmeal",
+      "url": "https://www.nofrills.ca/search?search-bar=oatmeal",
+      "shard": 4
+    },
+    {
+      "label": "cereal",
+      "url": "https://www.nofrills.ca/search?search-bar=cereal",
+      "shard": 5
+    },
+    {
+      "label": "olive oil",
+      "url": "https://www.nofrills.ca/search?search-bar=olive+oil",
+      "shard": 6
+    },
+    {
+      "label": "coca-cola",
+      "url": "https://www.nofrills.ca/search?search-bar=coca-cola",
+      "shard": 0
+    },
+    {
+      "label": "pepsi",
+      "url": "https://www.nofrills.ca/search?search-bar=pepsi",
+      "shard": 1
+    },
+    {
+      "label": "orange juice",
+      "url": "https://www.nofrills.ca/search?search-bar=orange+juice",
+      "shard": 2
+    },
+    {
+      "label": "apple juice",
+      "url": "https://www.nofrills.ca/search?search-bar=apple+juice",
+      "shard": 3
+    },
+    {
+      "label": "coffee",
+      "url": "https://www.nofrills.ca/search?search-bar=coffee",
+      "shard": 4
+    },
+    {
+      "label": "tea",
+      "url": "https://www.nofrills.ca/search?search-bar=tea",
+      "shard": 5
+    },
+    {
+      "label": "water",
+      "url": "https://www.nofrills.ca/search?search-bar=water",
+      "shard": 6
+    },
+    {
+      "label": "chips",
+      "url": "https://www.nofrills.ca/search?search-bar=chips",
+      "shard": 0
+    },
+    {
+      "label": "crackers",
+      "url": "https://www.nofrills.ca/search?search-bar=crackers",
+      "shard": 1
+    },
+    {
+      "label": "cookies",
+      "url": "https://www.nofrills.ca/search?search-bar=cookies",
+      "shard": 2
+    },
+    {
+      "label": "chocolate",
+      "url": "https://www.nofrills.ca/search?search-bar=chocolate",
+      "shard": 3
+    },
+    {
+      "label": "ice cream",
+      "url": "https://www.nofrills.ca/search?search-bar=ice+cream",
+      "shard": 4
+    },
+    {
+      "label": "peanut butter",
+      "url": "https://www.nofrills.ca/search?search-bar=peanut+butter",
+      "shard": 5
+    },
+    {
+      "label": "jam",
+      "url": "https://www.nofrills.ca/search?search-bar=jam",
+      "shard": 6
+    },
+    {
+      "label": "canned soup",
+      "url": "https://www.nofrills.ca/search?search-bar=canned+soup",
+      "shard": 0
+    },
+    {
+      "label": "canned beans",
+      "url": "https://www.nofrills.ca/search?search-bar=canned+beans",
+      "shard": 1
+    },
+    {
+      "label": "tomato sauce",
+      "url": "https://www.nofrills.ca/search?search-bar=tomato+sauce",
+      "shard": 2
+    },
+    {
+      "label": "ketchup",
+      "url": "https://www.nofrills.ca/search?search-bar=ketchup",
+      "shard": 3
+    },
+    {
+      "label": "mayonnaise",
+      "url": "https://www.nofrills.ca/search?search-bar=mayonnaise",
+      "shard": 4
+    },
+    {
+      "label": "soy sauce",
+      "url": "https://www.nofrills.ca/search?search-bar=soy+sauce",
+      "shard": 5
+    },
+    {
+      "label": "toilet paper",
+      "url": "https://www.nofrills.ca/search?search-bar=toilet+paper",
+      "shard": 6
+    },
+    {
+      "label": "paper towel",
+      "url": "https://www.nofrills.ca/search?search-bar=paper+towel",
+      "shard": 0
+    },
+    {
+      "label": "dish soap",
+      "url": "https://www.nofrills.ca/search?search-bar=dish+soap",
+      "shard": 1
+    },
+    {
+      "label": "laundry detergent",
+      "url": "https://www.nofrills.ca/search?search-bar=laundry+detergent",
+      "shard": 2
+    },
+    {
+      "label": "frozen pizza",
+      "url": "https://www.nofrills.ca/search?search-bar=frozen+pizza",
+      "shard": 3
+    }
+  ]
+}

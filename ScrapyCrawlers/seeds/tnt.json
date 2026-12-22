@@ -1,0 +1,306 @@
+{
+  "store": "tnt",
+  "total_seeds": 60,
+  "seeds": [
+    {
+      "label": "milk",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=milk",
+      "shard": 0
+    },
+    {
+      "label": "eggs",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=eggs",
+      "shard": 1
+    },
+    {
+      "label": "bread",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=bread",
+      "shard": 2
+    },
+    {
+      "label": "butter",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=butter",
+      "shard": 3
+    },
+    {
+      "label": "cheese",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=cheese",
+      "shard": 4
+    },
+    {
+      "label": "yogurt",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=yogurt",
+      "shard": 5
+    },
+    {
+      "label": "cream",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=cream",
+      "shard": 6
+    },
+    {
+      "label": "chicken",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=chicken",
+      "shard": 0
+    },
+    {
+      "label": "beef",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=beef",
+      "shard": 1
+    },
+    {
+      "label": "pork",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=pork",
+      "shard": 2
+    },
+    {
+      "label": "salmon",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=salmon",
+      "shard": 3
+    },
+    {
+      "label": "shrimp",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=shrimp",
+      "shard": 4
+    },
+    {
+      "label": "tofu",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=tofu",
+      "shard": 5
+    },
+    {
+      "label": "bacon",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=bacon",
+      "shard": 6
+    },
+    {
+      "label": "apples",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=apples",
+      "shard": 0
+    },
+    {
+      "label": "bananas",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=bananas",
+      "shard": 1
+    },
+    {
+      "label": "oranges",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=oranges",
+      "shard": 2
+    },
+    {
+      "label": "berries",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=berries",
+      "shard": 3
+    },
+    {
+      "label": "grapes",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=grapes",
+      "shard": 4
+    },
+    {
+      "label": "avocado",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=avocado",
+      "shard": 5
+    },
+    {
+      "label": "tomatoes",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=tomatoes",
+      "shard": 6
+    },
+    {
+      "label": "potatoes",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=potatoes",
+      "shard": 0
+    },
+    {
+      "label": "onions",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=onions",
+      "shard": 1
+    },
+    {
+      "label": "carrots",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=carrots",
+      "shard": 2
+    },
+    {
+      "label": "broccoli",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=broccoli",
+      "shard": 3
+    },
+    {
+      "label": "lettuce",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=lettuce",
+      "shard": 4
+    },
+    {
+      "label": "spinach",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=spinach",
+      "shard": 5
+    },
+    {
+      "label": "mushrooms",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=mushrooms",
+      "shard": 6
+    },
+    {
+      "label": "rice",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=rice",
+      "shard": 0
+    },
+    {
+      "label": "pasta",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=pasta",
+      "shard": 1
+    },
+    {
+      "label": "flour",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=flour",
+      "shard": 2
+    },
+    {
+      "label": "sugar",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=sugar",
+      "shard": 3
+    },
+    {
+      "label": "oatmeal",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=oatmeal",
+      "shard": 4
+    },
+    {
+      "label": "cereal",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=cereal",
+      "shard": 5
+    },
+    {
+      "label": "olive oil",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=olive+oil",
+      "shard": 6
+    },
+    {
+      "label": "coca-cola",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=coca-cola",
+      "shard": 0
+    },
+    {
+      "label": "pepsi",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=pepsi",
+      "shard": 1
+    },
+    {
+      "label": "orange juice",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=orange+juice",
+      "shard": 2
+    },
+    {
+      "label": "apple juice",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=apple+juice",
+      "shard": 3
+    },
+    {
+      "label": "coffee",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=coffee",
+      "shard": 4
+    },
+    {
+      "label": "tea",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=tea",
+      "shard": 5
+    },
+    {
+      "label": "water",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=water",
+      "shard": 6
+    },
+    {
+      "label": "chips",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=chips",
+      "shard": 0
+    },
+    {
+      "label": "crackers",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=crackers",
+      "shard": 1
+    },
+    {
+      "label": "cookies",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=cookies",
+      "shard": 2
+    },
+    {
+      "label": "chocolate",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=chocolate",
+      "shard": 3
+    },
+    {
+      "label": "ice cream",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=ice+cream",
+      "shard": 4
+    },
+    {
+      "label": "peanut butter",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=peanut+butter",
+      "shard": 5
+    },
+    {
+      "label": "jam",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=jam",
+      "shard": 6
+    },
+    {
+      "label": "canned soup",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=canned+soup",
+      "shard": 0
+    },
+    {
+      "label": "canned beans",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=canned+beans",
+      "shard": 1
+    },
+    {
+      "label": "tomato sauce",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=tomato+sauce",
+      "shard": 2
+    },
+    {
+      "label": "ketchup",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=ketchup",
+      "shard": 3
+    },
+    {
+      "label": "mayonnaise",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=mayonnaise",
+      "shard": 4
+    },
+    {
+      "label": "soy sauce",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=soy+sauce",
+      "shard": 5
+    },
+    {
+      "label": "toilet paper",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=toilet+paper",
+      "shard": 6
+    },
+    {
+      "label": "paper towel",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=paper+towel",
+      "shard": 0
+    },
+    {
+      "label": "dish soap",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=dish+soap",
+      "shard": 1
+    },
+    {
+      "label": "laundry detergent",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=laundry+detergent",
+      "shard": 2
+    },
+    {
+      "label": "frozen pizza",
+      "url": "https://www.tntsupermarket.com/eng/search.html?query=frozen+pizza",
+      "shard": 3
+    }
+  ]
+}

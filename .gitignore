@@ -6,3 +6,10 @@ WebScrapingDevelopment/
 
 # Secrets
 Backend/env.properties
+ScrapyCrawlers/.env
+
+# Crawler runtime output: JSONL results, logs, and the CDP Chrome
+# profile (contains cookies/session data - never commit)
+ScrapyCrawlers/out/
+
+ScrapyCrawlers/PROGRESS.md

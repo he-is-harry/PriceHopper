@@ -1,15 +1,13 @@
-# Define here the models for your scraped items
-#
-# See documentation in:
-# https://docs.scrapy.org/en/latest/topics/items.html
-
 import scrapy
 
 
 class GroceryItem(scrapy.Item):
-    product_name = scrapy.Field()
-    product_url = scrapy.Field()
-    store_name = scrapy.Field()
-    unit_price = scrapy.Field()
+    name = scrapy.Field()
+    price = scrapy.Field()
     scientific_price = scrapy.Field()
-
+    sci_unit_amount = scrapy.Field()
+    sci_unit = scrapy.Field()
+    company = scrapy.Field()
+    url = scrapy.Field()
+    image = scrapy.Field()
+    source_listing_url = scrapy.Field()
